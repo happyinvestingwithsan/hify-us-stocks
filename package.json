@@ -12,7 +12,7 @@
   "dependencies": {
     "imapflow": "^2.12.2",
     "lucide-react": "^0.511.0",
-    "mailparser": "^3.15.0",
+    "mailparser": "^3.15.13",
     "next": "^15.3.2",
     "react": "^19.1.0",
     "react-dom": "^19.1.0",
